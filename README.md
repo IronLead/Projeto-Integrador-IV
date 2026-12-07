@@ -72,24 +72,24 @@
 ## 📌 SPRINT 2 – ENTREGA EM 02/11/2026
 <div align="justify">
 <ul>
-<li>⬜ Como gestor financeiro, consultar o ranking dos materiais de maior impacto financeiro.</li>
-<li>⬜ Como analista de suprimentos, visualizar alertas de estoque parado, excessivo e risco de ruptura.</li>
-<li>⬜ Como analista de logística, identificar materiais com risco de obsolescência e gargalos no processo de reposição.</li>
-<li>⬜ Como planejador de estoque, consultar o tempo de cobertura em dias para cada item.</li>
-<li>⬜ Como analista de logística, visualizar análises preditivas de consumo.</li>
-<li>⬜ Como analista de logística, acompanhar indicadores de eficiência logística.</li>
-<li>⬜ Como cliente da CPTM, visualizar a evolução do dashboard com os ajustes da Entrega 1 implementados.</li>
-<li>⬜ Como gestor, navegar por um dashboard de BI estruturado, consolidado e com visual profissional.</li>
-<li>⬜ Como usuário final, acessar a plataforma de forma responsiva em diferentes telas e dispositivos.</li>
+<li>✅ Como gestor financeiro, consultar o ranking dos materiais de maior impacto financeiro.</li>
+<li>✅ Como analista de suprimentos, visualizar alertas de estoque parado, excessivo e risco de ruptura.</li>
+<li>✅ Como analista de logística, identificar materiais com risco de obsolescência e gargalos no processo de reposição.</li>
+<li>✅ Como planejador de estoque, consultar o tempo de cobertura em dias para cada item.</li>
+<li>✅ Como analista de logística, visualizar análises preditivas de consumo.</li>
+<li>✅ Como analista de logística, acompanhar indicadores de eficiência logística.</li>
+<li>✅ Como cliente da CPTM, visualizar a evolução do dashboard com os ajustes da Entrega 1 implementados.</li>
+<li>✅ Como gestor, navegar por um dashboard de BI estruturado, consolidado e com visual profissional.</li>
+<li>✅ Como usuário final, acessar a plataforma de forma responsiva em diferentes telas e dispositivos.</li>
 </ul>
 </div>
 
 ## 📌 SPRINT 3 – ENTREGA EM 27/11
 <div align="justify">
 <ul>
-<li>⬜ Como equipe de TI da CPTM, receber a documentação técnica do modelo de dados para futura integração com o ERP ALVO.</li>
-<li>⬜ Como gestor executivo, navegar por um dashboard gerencial consolidado com os principais KPIs estratégicos.</li>
-<li>⬜ Como cliente e avaliador, assistir ao vídeo demonstrativo e acompanhar a apresentação na Feira de Soluções.</li>
+<li>✅ Como equipe de TI da CPTM, receber a documentação técnica do modelo de dados para futura integração com o ERP ALVO.</li>
+<li>✅ Como gestor executivo, navegar por um dashboard gerencial consolidado com os principais KPIs estratégicos.</li>
+<li>✅ Como cliente e avaliador, assistir ao vídeo demonstrativo e acompanhar a apresentação na Feira de Soluções.</li>
 </ul>
 </div>
 <br>
