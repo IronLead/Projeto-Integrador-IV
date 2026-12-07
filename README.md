@@ -137,7 +137,7 @@
 * <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Apresentação - Sprint 1](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Apresentacao-Sprint-1.pdf)
 * <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Apresentação - Sprint 2](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Apresenta%C3%A7%C3%A3o%20-%20Sprint%202.pdf)
 * <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Apresentação - Feira de Soluções](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Feira%20de%20Solu%C3%A7%C3%B5es%20-%20API%20IV.pdf)
-* * <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Feira de Soluções - API IV](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Relat%C3%B3rio%20final%20-%20API%20IV.pdf)
+* <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Feira de Soluções - API IV](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Relat%C3%B3rio%20final%20-%20API%20IV.pdf)
 <br>
 
 # FERRAMENTAS UTILIZADAS 
