@@ -120,7 +120,7 @@
 
 <!-- Estrutura reservada: inserir aqui o link do relatório/documentação técnica do projeto assim que estiver disponível. -->
 
-* <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Relatório - Sprint 1](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Relatorio-Sprint-1.pdf)
+* <img src="https://github.com/user-attachments/assets/6240b221-eb7d-4cc7-957c-93622513f7c5" width="30"/> 🔗 [Relatório Inicial - API IV](https://github.com/IronLead/Projeto-Integrador-IV/blob/main/Relat%C3%B3rio%20inicial%20-%20API%20IV.pdf)
 <br>
 
 # APRESENTAÇÃO EM SLIDE
